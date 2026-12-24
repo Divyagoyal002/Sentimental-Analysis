@@ -1,5 +1,16 @@
 # Sentiment Analysis with TextBlob and Twitter API
 
+<!-- about:start -->
+## About this project
+
+| | |
+|---|---|
+| **Purpose** | Notebook that fetches recent tweets with the Twitter API (tweepy), cleans them, and scores their sentiment with TextBlob. |
+| **Why I created it** | To learn the basics of collecting social-media text and running sentiment analysis on it. |
+| **Created** | 2024-11-12 |
+| **Last updated** | 2024-11-14 |
+<!-- about:end -->
+
 Welcome to the **Sentiment Analysis with TextBlob and Twitter API** project! This repository demonstrates how to use Python to fetch tweets from Twitter, clean the text data, and perform sentiment analysis using **TextBlob**.
 
 ## Project Overview
